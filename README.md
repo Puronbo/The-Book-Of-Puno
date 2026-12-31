@@ -6,8 +6,8 @@ The order of the words is the order in which the thoughts occurred, as complemen
 
 Note: `S.` stands for `Sayson`.
 
-DOI: 10.5281/zenodo.25820755
-Record: https://zenodo.org/records/25820755
+DOI: 10.5281/zenodo.25820754
+Record: https://zenodo.org/records/25820754
 
 ## Application feasibility: titled full names as identities
 
